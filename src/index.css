@@ -1,0 +1,272 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.auth-form input {
+  padding: 12px;
+}
+
+.auth-form button {
+  padding: 12px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+}
+
+.navbar {
+  background: #0b7285;
+  color: white;
+  padding: 15px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links button {
+  padding: 8px 14px;
+}
+.explore-page {
+  padding: 30px;
+}
+
+.explore-page h1 {
+  margin-bottom: 20px;
+}
+
+.search-container {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.search-container input {
+  flex: 1;
+  padding: 12px;
+}
+
+.search-container select {
+  padding: 12px;
+}
+
+.country-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.country-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.country-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.1);
+
+  transition: 0.3s;
+}
+
+.country-card:hover {
+  transform: translateY(-5px);
+}
+
+.country-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.country-content {
+  padding: 15px;
+}
+
+.country-content h3 {
+  margin-bottom: 10px;
+}
+
+.country-content p {
+  margin-bottom: 8px;
+}
+.country-detail-page {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.country-info {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.detail-flag {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.country-info h1 {
+  margin-bottom: 20px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.detail-grid div {
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.action-buttons button {
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.action-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.center-text {
+  text-align: center;
+  margin-top: 50px;
+}
+.bucket-page {
+  padding: 30px;
+}
+
+.bucket-page h1 {
+  margin-bottom: 20px;
+}
+
+.tabs-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tabs-container button {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.active-tab {
+  background: #0b7285;
+  color: white;
+}
+
+.bucket-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.bucket-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bucket-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.bucket-card h3 {
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+.bucket-card p {
+  margin-bottom: 12px;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-actions a {
+  text-decoration: none;
+  color: #0b7285;
+  font-weight: bold;
+}
+
+.card-actions button {
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
